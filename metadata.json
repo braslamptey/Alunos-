@@ -1,0 +1,8 @@
+{
+  "name": "Alunos App",
+  "description": "Sistema escolar oficial do Alunos App: controle de alunos, turmas, cursos letivos, faturas de mensalidades e diário de frequência diária.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
